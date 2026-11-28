@@ -1,14 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Books web page to search and save books to read - Final Project WDD 330">
     <title>Books Menu</title>
-    <link rel="stylesheet" href="/css.style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
+
 <body>
-    <h1>Books Menu</h1>
-    
+    <header>
+    <img src="public/images/bookmenu-logo.svg" alt="Books Menu Logo" width="48" height="48">
+        <span>Books Menu</span>
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li class="current"><a href="index.html">Home</a></li>
+                <li><a href="myReadingList.html">My Reading List</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-container" aria-label="Banner">
+            <img src="public/images/book-banner.jpg" alt="books library">
+        </section>
+        
+        <section class="random-book">
+            <div class="random-book-header">
+                <h2 id="random-book-heading">Random Book</h2>
+                <button type="button" id="surprise-btn">SURPRISE Me!</button>
+            </div>
+            <div id="random-book-card"></div>
+        </section>
+        <section class="books-section" aria-labelledby="books-heading">
+      <h2 id="books-heading">Books</h2>
+
+      <div class="books-controls">
+        <div class="filters-box">
+          <label for="filter-select">Filters</label>
+          <select id="filter-select">
+            <option value="">All</option>
+          </select>
+        </div>
+
+        <form class="search-box" id="search-form" role="search">
+          <label for="search-input" class="visually-hidden">Search books</label>
+          <input type="search" id="search-input" placeholder="Search...">
+          <button type="submit">SEARCH</button>
+        </form>
+      </div>
+
+      <div id="books-grid" class="books-grid" aria-live="polite">
+      
+      </div>
+
+      <div class="load-more-wrapper">
+        <button type="button" id="load-more-btn">LOAD MORE</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Books Menu — WDD 330</p>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
 </body>
+
 </html>

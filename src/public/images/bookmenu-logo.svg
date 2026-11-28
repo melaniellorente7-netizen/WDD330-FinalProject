@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="BookMenu Logo">
+  <defs>
+    
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A2C17" />
+      <stop offset="100%" stop-color="#2B1A0E" />
+    </linearGradient>
+
+    
+    <linearGradient id="fold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E06D1B" />
+      <stop offset="100%" stop-color="#B85312" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="24" y="24" width="464" height="464" rx="112" ry="112" fill="url(#bg-grad)" />
+
+  
+  <g fill="none" stroke="#F0A83A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    
+    
+    <path d="M 256 172 
+             C 226 142, 174 134, 128 138 
+             L 128 332 
+             C 174 328, 226 336, 256 364 Z" />
+
+    
+    <path d="M 104 156 
+             L 104 352 
+             C 162 348, 218 354, 256 376 
+             C 294 354, 350 348, 408 352 
+             L 408 196" />
+
+    
+    <path d="M 256 172 
+             C 280 148, 316 138, 352 137" />
+    <path d="M 384 196 
+             L 384 332 
+             C 338 328, 286 336, 256 364" />
+  </g>
+
+  
+  <path d="M 358 128 
+           L 416 186 
+           L 368 186 
+           C 361 186, 358 183, 358 176 Z" fill="url(#fold-grad)" />
+</svg>
