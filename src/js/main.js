@@ -3,12 +3,15 @@ import { showBooks } from "./bookCard.js";
 import { setupSearchBar } from "./searchBar.js";
 import { setupFilterBar } from "./filterBar.js";
 import { showRandomBook } from "./randomBook.js";
+import { setupQuote } from "./quote.js";
+
 
 
 const booksGrid = document.querySelector("#books-grid");
 const loadMoreButton = document.querySelector("#load-more-btn");
 const surpriseButton = document.querySelector("#surprise-btn");
 
+setupQuote();
 surpriseButton.addEventListener("click", showRandomBook);
 
 let currentQuery = "";

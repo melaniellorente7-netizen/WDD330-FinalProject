@@ -28,6 +28,17 @@
     <section class="hero-container" aria-label="Banner">
       <img src="public/images/book-banner.jpg" alt="books library">
     </section>
+    <section class="reading-quote" aria-labelledby="quote-heading">
+  <h2 id="quote-heading">Get your quote of the day</h2>
+
+  <blockquote aria-live="polite">
+    <p id="quote-text">Click the button to get a quote.</p>
+    <footer><cite id="quote-author"></cite></footer>
+  </blockquote>
+
+  <button type="button" id="get-quote-btn">Get a quote</button>
+  <p id="quote-status" aria-live="polite"></p>
+</section>
 
     <section class="random-book">
       <div class="random-book-header">
@@ -113,6 +124,13 @@
 
   <footer>
     <p>&copy; 2026 Books Menu — WDD 330</p>
+    <p class="data-attribution">
+      Book data:
+      <a href="https://openlibrary.org/" target="_blank" rel="noopener noreferrer">Open Library</a>
+      &middot;
+      Quotes:
+      <a href="https://dummyjson.com/docs/quotes" target="_blank" rel="noopener noreferrer">DummyJSON</a>
+    </p>
   </footer>
 
   <script type="module" src="./js/main.js"></script>
