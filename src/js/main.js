@@ -1,9 +1,15 @@
 import { searchBooks } from "./openLibrary.js";
 import { showBooks } from "./bookCard.js";
 import { setupSearchBar } from "./searchBar.js";
+import { setupFilterBar } from "./filterBar.js";
+import { showRandomBook } from "./randomBook.js";
+
 
 const booksGrid = document.querySelector("#books-grid");
 const loadMoreButton = document.querySelector("#load-more-btn");
+const surpriseButton = document.querySelector("#surprise-btn");
+
+surpriseButton.addEventListener("click", showRandomBook);
 
 let currentQuery = "";
 let currentPage = 1;
@@ -34,6 +40,11 @@ setupSearchBar((query) => {
   currentQuery = query;
   loadBooks();
 });
+
+setupFilterBar((genre) => {
+  currentQuery = genre ? `subject:${genre}` : "";
+  loadBooks();
+})
 
 loadMoreButton.addEventListener("click", () => {
   loadBooks(true);

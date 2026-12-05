@@ -2,41 +2,41 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Books web page to search and save books to read - Final Project WDD 330">
-    <title>Books Menu</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Books web page to search and save books to read - Final Project WDD 330">
+  <title>Books Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
-    <header>
+  <header>
     <img src="public/images/bookmenu-logo.svg" alt="Books Menu Logo" width="48" height="48">
-        <span>Books Menu</span>
-        <nav id="nav-bar" class="navigation">
-            <ul>
-                <li class="current"><a href="index.html">Home</a></li>
-                <li><a href="myReadingList.html">My Reading List</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section class="hero-container" aria-label="Banner">
-            <img src="public/images/book-banner.jpg" alt="books library">
-        </section>
-        
-        <section class="random-book">
-            <div class="random-book-header">
-                <h2 id="random-book-heading">Random Book</h2>
-                <button type="button" id="surprise-btn">SURPRISE Me!</button>
-            </div>
-            <div id="random-book-card"></div>
-        </section>
-        <section class="books-section" aria-labelledby="books-heading">
+    <span>Books Menu</span>
+    <nav id="nav-bar" class="navigation">
+      <ul>
+        <li class="current"><a href="index.html">Home</a></li>
+        <li><a href="myReadingList.html">My Reading List</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero-container" aria-label="Banner">
+      <img src="public/images/book-banner.jpg" alt="books library">
+    </section>
+
+    <section class="random-book">
+      <div class="random-book-header">
+        <h2 id="random-book-heading">Random Book</h2>
+        <button type="button" id="surprise-btn">SURPRISE Me!</button>
+      </div>
+      <div id="random-book-card"></div>
+    </section>
+    <section class="books-section" aria-labelledby="books-heading">
       <h2 id="books-heading">Books</h2>
 
       <div class="books-controls">
@@ -55,13 +55,60 @@
       </div>
 
       <div id="books-grid" class="books-grid" aria-live="polite">
-      
+
       </div>
 
       <div class="load-more-wrapper">
         <button type="button" id="load-more-btn">LOAD MORE</button>
       </div>
     </section>
+    <dialog id="book-detail-dialog" aria-labelledby="book-detail-title">
+      <button type="button" id="book-detail-close" aria-label="Close book details">Close</button>
+      <button type="button" id="book-detail-save">Add to My Reading List</button>
+      <h2 id="book-detail-title"></h2>
+      <img id="book-detail-cover" alt="Book cover">
+      <p id="book-detail-author"></p>
+      <p id="book-detail-description"></p>
+
+      <dl>
+        <div>
+          <dt>Rating</dt>
+          <dd id="book-detail-rating"></dd>
+        </div>
+        <div>
+          <dt>Pages</dt>
+          <dd id="book-detail-pages"></dd>
+        </div>
+        <div>
+          <dt>Published</dt>
+          <dd id="book-detail-published"></dd>
+        </div>
+      </dl>
+
+      <section aria-labelledby="book-detail-subjects-heading">
+        <h3 id="book-detail-subjects-heading">Categories</h3>
+        <ul id="book-detail-subjects"></ul>
+      </section>
+
+    </dialog>
+    <dialog id="author-info-dialog" aria-labelledby="author-info-title">
+      <button type="button" id="author-info-close" aria-label="Close author details">
+        Close
+      </button>
+
+      <h2 id="author-info-title"></h2>
+      <p id="author-info-bio"></p>
+
+      <section aria-labelledby="author-top-works-heading">
+        <h3 id="author-top-works-heading">Featured works</h3>
+        <ul id="author-top-works"></ul>
+      </section>
+
+      <section aria-labelledby="author-other-works-heading">
+        <h3 id="author-other-works-heading">Other books</h3>
+        <ul id="author-other-works"></ul>
+      </section>
+    </dialog>
   </main>
 
   <footer>

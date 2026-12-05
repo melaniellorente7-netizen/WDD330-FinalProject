@@ -9,7 +9,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'src/index.html'),
-    
+        myReadingList: resolve(__dirname, 'src/myReadingList.html'),
       },
     },
   },
